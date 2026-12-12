@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">GitBeam</string>
+    <string name="tagline">GitHub 本地 DNS 加速</string>
+
+    <string name="tab_accel">加速</string>
+    <string name="tab_settings">設定</string>
+    <string name="tab_diag">診斷</string>
+
+    <string name="status_off">未加速</string>
+    <string name="status_off_desc">開啟開關開始加速</string>
+    <string name="status_on">加速中</string>
+    <string name="status_on_desc">GitHub 的網域名稱解析已最佳化</string>
+
+    <string name="stat_line">已快取 %1$d 個網域 · 已處理 %2$d 次查詢</string>
+
+    <string name="site_github">GitHub</string>
+    <string name="site_github_desc">github.com 及其全部子網域</string>
+
+    <string name="hint">只替換 DNS 應答，不解密、不代理、不修改任何流量。</string>
+    <string name="private_dns_warning">系統的「私人 DNS」已設為指定主機名稱，會繞過本應用程式。請在系統設定中關閉。</string>
+
+    <string name="dns_title">DNS</string>
+    <string name="doh_title">DoH 伺服器</string>
+    <string name="doh_auto">自動（建議）</string>
+    <string name="doh_dnspod">DNSPod</string>
+    <string name="doh_ali">阿里 DNS</string>
+    <string name="doh_cloudflare">Cloudflare</string>
+    <string name="doh_google">Google</string>
+
+    <string name="optimize_title">驗證並排序 IP</string>
+    <string name="optimize_desc">對每個候選 IP 做 TLS 握手，最快的排最前</string>
+
+    <string name="ipv6_title">IPv6 應答</string>
+    <string name="ipv6_desc">攔截 AAAA 記錄，強制使用 IPv4</string>
+    <string name="ipv6_block">攔截</string>
+    <string name="ipv6_allow">放行</string>
+
+    <string name="cache_title">快取時長</string>
+    <string name="cache_value">%1$d 分鐘</string>
+
+    <string name="domains_title">網域</string>
+    <string name="custom_domains">自訂網域</string>
+    <string name="custom_domains_desc">額外需要加速的主機名稱</string>
+    <string name="custom_count">已新增 %1$d 個</string>
+    <string name="add_domain">新增網域</string>
+    <string name="domain_hint">example.com</string>
+    <string name="domain_invalid">網域格式不正確</string>
+    <string name="domain_added">已新增</string>
+    <string name="remove_hint">點擊網域可刪除</string>
+
+    <string name="general_title">一般</string>
+    <string name="logging_title">保留診斷記錄</string>
+    <string name="logging_desc">記錄最近 120 筆事件</string>
+    <string name="language_title">語言</string>
+    <string name="lang_system">跟隨系統</string>
+    <string name="lang_zh_cn">简体中文</string>
+    <string name="lang_zh_tw">繁體中文</string>
+    <string name="lang_en">English</string>
+    <string name="about_title">關於</string>
+    <string name="about_text">GitBeam 1.1.0\n一個針對 GitHub 的本地 DNS 加速器。\n無需伺服器、無需憑證、不解密流量。</string>
+
+    <string name="diag_stats">統計</string>
+    <string name="stat_intercepted">收到的 DNS 查詢</string>
+    <string name="stat_accelerated">加速的解析</string>
+    <string name="stat_doh_ok">DoH 成功</string>
+    <string name="stat_doh_fail">DoH 失敗</string>
+    <string name="diag_events">事件</string>
+    <string name="diag_test">測試 github.com</string>
+    <string name="diag_clear">清空記錄</string>
+    <string name="diag_empty">尚無事件</string>
+    <string name="diag_off">開啟加速後這裡會顯示即時事件</string>
+    <string name="test_running">測試中…</string>
+    <string name="test_report">DoH 回傳 %1$d 個位址，耗時 %2$d 毫秒</string>
+    <string name="test_report_fail">DoH 沒有回傳任何位址</string>
+
+    <string name="notification_title">GitBeam 正在執行</string>
+    <string name="notification_text">正在最佳化 GitHub 的 DNS</string>
+
+    <string name="vpn_denied">未取得 VPN 權限</string>
+    <string name="add">新增</string>
+    <string name="ok">確定</string>
+    <string name="cancel">取消</string>
+    <string name="clear">清空</string>
+    <string name="recent_title">最近活動</string>
+    <string name="theme_title">主題</string>
+    <string name="theme_system">跟隨系統</string>
+    <string name="theme_light">淺色</string>
+    <string name="theme_dark">深色</string>
+    <string name="autostart_title">開機自動開啟</string>
+    <string name="autostart_desc">重新啟動手機後自動啟動加速</string>
+    <string name="about_repo">專案倉庫</string>
+    <string name="about_author">作者</string>
+    <string name="about_version">版本 %1$s</string>
+    <string name="about_tagline">面向 GitHub 的本地 DNS 加速器。無需伺服器、無需憑證、不解密流量。</string>
+    <string name="test_best">最快 %1$s · %2$d ms</string>
+    <string name="test_all_failed">沒有位址完成 TLS 握手</string>
+    <string name="quick_test">測試</string>
+    <string name="test_section">連線測試</string>
+    <string name="domains_empty">尚無自訂網域</string>
+    <string name="net_section">GitHub 連線狀態</string>
+    <string name="net_status_idle">未測試</string>
+    <string name="net_status_checking">正在測試…</string>
+    <string name="net_status_ok">可連線 · %1$d ms</string>
+    <string name="net_status_fail">無法連線</string>
+    <string name="net_detail">DoH %1$d ms · %2$d 個位址</string>
+    <string name="net_best">TLS 握手 %1$d ms · %2$s</string>
+    <string name="net_no_handshake">沒有位址完成 TLS 握手</string>
+    <string name="net_doh_blocked">DoH 不可達，只剩內建位址表</string>
+    <string name="net_polluted">系統 DNS 傳回 %1$s，這個位址連不上 GitHub，GitBeam 會取代它</string>
+    <string name="net_hint">點一下測試目前網路能否連上 GitHub</string>
+</resources>

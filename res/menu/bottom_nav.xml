@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/tab_accel"
+        android:icon="@drawable/ic_bolt"
+        android:title="@string/tab_accel" />
+    <item
+        android:id="@+id/tab_settings"
+        android:icon="@drawable/ic_settings"
+        android:title="@string/tab_settings" />
+    <item
+        android:id="@+id/tab_diag"
+        android:icon="@drawable/ic_pulse"
+        android:title="@string/tab_diag" />
+</menu>

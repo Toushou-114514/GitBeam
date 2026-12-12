@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">GitBeam</string>
+    <string name="tagline">DNS accelerator for GitHub</string>
+
+    <string name="tab_accel">Accelerate</string>
+    <string name="tab_settings">Settings</string>
+    <string name="tab_diag">Diagnostics</string>
+
+    <string name="status_off">Not running</string>
+    <string name="status_off_desc">Turn on the switch to start</string>
+    <string name="status_on">Accelerating</string>
+    <string name="status_on_desc">DNS answers for GitHub are optimized</string>
+
+    <string name="stat_line">%1$d domains cached · %2$d queries handled</string>
+
+    <string name="site_github">GitHub</string>
+    <string name="site_github_desc">github.com and every subdomain</string>
+
+    <string name="hint">Only DNS answers are replaced. Traffic is never decrypted, proxied or modified.</string>
+    <string name="private_dns_warning">Private DNS is set to a host name. Turn it off in Android settings, otherwise queries bypass GitBeam.</string>
+
+    <string name="dns_title">DNS</string>
+    <string name="doh_title">DoH server</string>
+    <string name="doh_auto">Auto (recommended)</string>
+    <string name="doh_dnspod">DNSPod</string>
+    <string name="doh_ali">AliDNS</string>
+    <string name="doh_cloudflare">Cloudflare</string>
+    <string name="doh_google">Google</string>
+
+    <string name="optimize_title">Verify and rank IPs</string>
+    <string name="optimize_desc">TLS handshake with every candidate, fastest first</string>
+
+    <string name="ipv6_title">IPv6 answers</string>
+    <string name="ipv6_desc">Block AAAA records so clients use IPv4</string>
+    <string name="ipv6_block">Block</string>
+    <string name="ipv6_allow">Allow</string>
+
+    <string name="cache_title">Cache lifetime</string>
+    <string name="cache_value">%1$d min</string>
+
+    <string name="domains_title">Domains</string>
+    <string name="custom_domains">Custom domains</string>
+    <string name="custom_domains_desc">Extra host names to accelerate</string>
+    <string name="custom_count">%1$d added</string>
+    <string name="add_domain">Add domain</string>
+    <string name="domain_hint">example.com</string>
+    <string name="domain_invalid">Not a valid domain name</string>
+    <string name="domain_added">Added</string>
+    <string name="remove_hint">Tap a domain to remove it</string>
+
+    <string name="general_title">General</string>
+    <string name="logging_title">Keep diagnostics</string>
+    <string name="logging_desc">Record the last 120 events</string>
+    <string name="language_title">Language</string>
+    <string name="lang_system">Follow system</string>
+    <string name="lang_zh_cn">简体中文</string>
+    <string name="lang_zh_tw">繁體中文</string>
+    <string name="lang_en">English</string>
+    <string name="about_title">About</string>
+    <string name="about_text">GitBeam 1.1.0\nA local DNS accelerator for GitHub.\nNo server, no certificate, no decryption.</string>
+
+    <string name="diag_stats">Statistics</string>
+    <string name="stat_intercepted">DNS queries seen</string>
+    <string name="stat_accelerated">Accelerated lookups</string>
+    <string name="stat_doh_ok">DoH success</string>
+    <string name="stat_doh_fail">DoH failure</string>
+    <string name="diag_events">Events</string>
+    <string name="diag_test">Test github.com</string>
+    <string name="diag_clear">Clear log</string>
+    <string name="diag_empty">No events yet</string>
+    <string name="diag_off">Turn on acceleration to see live events</string>
+    <string name="test_running">Testing…</string>
+    <string name="test_report">DoH returned %1$d addresses in %2$d ms</string>
+    <string name="test_report_fail">DoH returned no address</string>
+
+    <string name="notification_title">GitBeam is running</string>
+    <string name="notification_text">Optimizing DNS for GitHub</string>
+
+    <string name="vpn_denied">VPN permission denied</string>
+    <string name="add">Add</string>
+    <string name="ok">OK</string>
+    <string name="cancel">Cancel</string>
+    <string name="clear">Clear</string>
+    <string name="recent_title">Recent activity</string>
+    <string name="theme_title">Theme</string>
+    <string name="theme_system">Follow system</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_dark">Dark</string>
+    <string name="autostart_title">Start on boot</string>
+    <string name="autostart_desc">Turn the tunnel on after the phone restarts</string>
+    <string name="about_repo">Repository</string>
+    <string name="about_author">Author</string>
+    <string name="about_version">Version %1$s</string>
+    <string name="about_tagline">A local DNS accelerator for GitHub. No server, no certificate, no decryption.</string>
+    <string name="test_best">Fastest %1$s · %2$d ms</string>
+    <string name="test_all_failed">No address completed a TLS handshake</string>
+    <string name="quick_test">Run</string>
+    <string name="test_section">Connectivity test</string>
+    <string name="domains_empty">No custom domains yet</string>
+    <string name="net_section">GitHub connectivity</string>
+    <string name="net_status_idle">Not tested</string>
+    <string name="net_status_checking">Checking…</string>
+    <string name="net_status_ok">Reachable · %1$d ms</string>
+    <string name="net_status_fail">Unreachable</string>
+    <string name="net_detail">DoH %1$d ms · %2$d addresses</string>
+    <string name="net_best">TLS handshake %1$d ms · %2$s</string>
+    <string name="net_no_handshake">No address completed a TLS handshake</string>
+    <string name="net_doh_blocked">DoH unreachable; only the built-in address table is left</string>
+    <string name="net_polluted">System DNS answered %1$s, which cannot reach GitHub — GitBeam replaces it</string>
+    <string name="net_hint">Tap to test whether this network can reach GitHub</string>
+</resources>

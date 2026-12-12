@@ -1,0 +1,294 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:clipToPadding="false"
+    android:fillViewport="true"
+    android:paddingBottom="24dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingStart="16dp"
+        android:paddingEnd="16dp">
+
+        <!-- Domains -->
+        <TextView
+            style="@style/Widget.GitBeam.SectionHeader"
+            android:text="@string/domains_title" />
+
+        <com.google.android.material.card.MaterialCardView
+            style="@style/Widget.GitBeam.Card"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <LinearLayout
+                android:id="@+id/row_custom_domains"
+                style="@style/Widget.GitBeam.Row">
+
+                <TextView
+                    style="@style/Widget.GitBeam.RowTitle"
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:text="@string/custom_domains" />
+
+                <TextView
+                    android:id="@+id/custom_value"
+                    style="@style/Widget.GitBeam.RowValue" />
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <!-- DNS -->
+        <TextView
+            style="@style/Widget.GitBeam.SectionHeader"
+            android:text="@string/dns_title" />
+
+        <com.google.android.material.card.MaterialCardView
+            style="@style/Widget.GitBeam.Card"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+                <LinearLayout
+                    android:id="@+id/row_doh"
+                    style="@style/Widget.GitBeam.Row">
+
+                    <TextView
+                        style="@style/Widget.GitBeam.RowTitle"
+                        android:layout_width="0dp"
+                        android:layout_weight="1"
+                        android:text="@string/doh_title" />
+
+                    <TextView
+                        android:id="@+id/doh_value"
+                        style="@style/Widget.GitBeam.RowValue" />
+                </LinearLayout>
+
+                <com.google.android.material.divider.MaterialDivider
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="16dp"
+                    android:layout_marginEnd="16dp" />
+
+                <LinearLayout style="@style/Widget.GitBeam.RowStatic">
+
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:orientation="vertical">
+
+                        <TextView
+                            style="@style/Widget.GitBeam.RowTitle"
+                            android:text="@string/optimize_title" />
+
+                        <TextView
+                            style="@style/Widget.GitBeam.RowDesc"
+                            android:text="@string/optimize_desc" />
+                    </LinearLayout>
+
+                    <com.google.android.material.materialswitch.MaterialSwitch
+                        android:id="@+id/switch_optimize"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="16dp" />
+                </LinearLayout>
+
+                <com.google.android.material.divider.MaterialDivider
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="16dp"
+                    android:layout_marginEnd="16dp" />
+
+                <LinearLayout style="@style/Widget.GitBeam.RowStatic">
+
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:orientation="vertical">
+
+                        <TextView
+                            style="@style/Widget.GitBeam.RowTitle"
+                            android:text="@string/ipv6_title" />
+
+                        <TextView
+                            style="@style/Widget.GitBeam.RowDesc"
+                            android:text="@string/ipv6_desc" />
+                    </LinearLayout>
+
+                    <com.google.android.material.materialswitch.MaterialSwitch
+                        android:id="@+id/switch_ipv6"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="16dp" />
+                </LinearLayout>
+
+                <com.google.android.material.divider.MaterialDivider
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="16dp"
+                    android:layout_marginEnd="16dp" />
+
+                <LinearLayout
+                    android:id="@+id/row_cache"
+                    style="@style/Widget.GitBeam.Row">
+
+                    <TextView
+                        style="@style/Widget.GitBeam.RowTitle"
+                        android:layout_width="0dp"
+                        android:layout_weight="1"
+                        android:text="@string/cache_title" />
+
+                    <TextView
+                        android:id="@+id/cache_value"
+                        style="@style/Widget.GitBeam.RowValue" />
+                </LinearLayout>
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <!-- General -->
+        <TextView
+            style="@style/Widget.GitBeam.SectionHeader"
+            android:text="@string/general_title" />
+
+        <com.google.android.material.card.MaterialCardView
+            style="@style/Widget.GitBeam.Card"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+                <LinearLayout style="@style/Widget.GitBeam.RowStatic">
+
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:orientation="vertical">
+
+                        <TextView
+                            style="@style/Widget.GitBeam.RowTitle"
+                            android:text="@string/logging_title" />
+
+                        <TextView
+                            style="@style/Widget.GitBeam.RowDesc"
+                            android:text="@string/logging_desc" />
+                    </LinearLayout>
+
+                    <com.google.android.material.materialswitch.MaterialSwitch
+                        android:id="@+id/switch_logging"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="16dp" />
+                </LinearLayout>
+
+                <com.google.android.material.divider.MaterialDivider
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="16dp"
+                    android:layout_marginEnd="16dp" />
+
+                <LinearLayout style="@style/Widget.GitBeam.RowStatic">
+
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:orientation="vertical">
+
+                        <TextView
+                            style="@style/Widget.GitBeam.RowTitle"
+                            android:text="@string/autostart_title" />
+
+                        <TextView
+                            style="@style/Widget.GitBeam.RowDesc"
+                            android:text="@string/autostart_desc" />
+                    </LinearLayout>
+
+                    <com.google.android.material.materialswitch.MaterialSwitch
+                        android:id="@+id/switch_autostart"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="16dp" />
+                </LinearLayout>
+
+                <com.google.android.material.divider.MaterialDivider
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="16dp"
+                    android:layout_marginEnd="16dp" />
+
+                <LinearLayout
+                    android:id="@+id/row_theme"
+                    style="@style/Widget.GitBeam.Row">
+
+                    <TextView
+                        style="@style/Widget.GitBeam.RowTitle"
+                        android:layout_width="0dp"
+                        android:layout_weight="1"
+                        android:text="@string/theme_title" />
+
+                    <TextView
+                        android:id="@+id/theme_value"
+                        style="@style/Widget.GitBeam.RowValue" />
+                </LinearLayout>
+
+                <com.google.android.material.divider.MaterialDivider
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="16dp"
+                    android:layout_marginEnd="16dp" />
+
+                <LinearLayout
+                    android:id="@+id/row_language"
+                    style="@style/Widget.GitBeam.Row">
+
+                    <TextView
+                        style="@style/Widget.GitBeam.RowTitle"
+                        android:layout_width="0dp"
+                        android:layout_weight="1"
+                        android:text="@string/language_title" />
+
+                    <TextView
+                        android:id="@+id/lang_value"
+                        style="@style/Widget.GitBeam.RowValue" />
+                </LinearLayout>
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <!-- About -->
+        <TextView
+            style="@style/Widget.GitBeam.SectionHeader"
+            android:text="@string/about_title" />
+
+        <com.google.android.material.card.MaterialCardView
+            style="@style/Widget.GitBeam.Card"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <LinearLayout
+                android:id="@+id/row_about"
+                style="@style/Widget.GitBeam.Row">
+
+                <TextView
+                    style="@style/Widget.GitBeam.RowTitle"
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:text="@string/app_name" />
+
+                <TextView
+                    android:id="@+id/about_version"
+                    style="@style/Widget.GitBeam.RowValue" />
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>
